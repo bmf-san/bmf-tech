@@ -18,15 +18,13 @@ draft: false
 
 # Overview
 
-I serve as chief of the Authentication and Authorization Platform Unit at SmartHR. On November 30, 2026, I spoke at an event on launching multi-product platforms, co-hosted by Loglass, LayerX, and SmartHR. My talk covered how we carve authentication out of a monolith.
+In multi-tenant SaaS, several companies or organizations (tenants) share one service. One user may also belong to several tenants. Here, multi-tenant authentication means the mechanism that lets such a user switch tenants and log in to each one.
 
-In that talk, I said we left SAML and multi-tenant authentication outside the scope of the new authentication platform for now. By multi-tenant authentication, I mean the mechanism that lets a user who belongs to several tenants switch tenants and log in to each one. We left them outside because they involve many factors we need to consider together, such as how we use SAML, how we model accounts, and how authorization works.
+Multi-tenant authentication is hard to handle when you build an authentication platform or carve authentication out of a monolith. It involves many factors to consider together, such as how to use SAML, how to model accounts, and how authorization works.
 
-This post organizes those factors in general terms, apart from any specific product. Here is the conclusion first: the difficulty does not lie in any single technology. It lies in how three things tangle inside a single login: authentication, which confirms who the user is; authorization, which decides what the user may do in which tenant; and the policies each tenant sets. So before choosing technology, decide how to model accounts and which layers guard tenant boundaries. Decide who owns each of them at the same time.
+This post organizes those factors. Here is the conclusion first: the difficulty does not lie in any single technology. It lies in how three things tangle inside a single login: authentication, which confirms who the user is; authorization, which decides what the user may do in which tenant; and the policies each tenant sets. So before choosing technology, decide how to model accounts and which layers guard tenant boundaries. Decide who owns each of them at the same time.
 
 This post targets people who design authentication or authorization for multi-tenant SaaS, and people about to carve out an authentication platform. It does not explain specifications, compare IDaaS products, or describe the design of a specific product. For specification details, see the related posts and references.
-
-Note that this post reflects my personal views, not those of my employer. The design examples describe generalized patterns, not the implementation of any specific product.
 
 # Aligning the terms
 
@@ -73,7 +71,7 @@ Per-tenant accounts leave few paths for one tenant's data to leak into another. 
 
 Splitting accounts from memberships improves the cross-tenant experience. In exchange, a successful login no longer justifies entering a tenant. You need to keep checking "who the user is" and "what the user may do in which tenant" separately, even after login.
 
-A talk from Loglass compares three options for how to present per-tenant differences to users: a login page per tenant, an account per tenant, and one account that asks only for missing authentication. Its comparison covers tenant controls and the login experience, and also operational effort and IDaaS costs. The account model is a decision with that much reach.
+If you widen the question to how you present per-tenant differences to users, you get three options: a login page per tenant, an account per tenant, and one account that asks only for missing authentication. A published case study compares these three on tenant controls and the login experience, and also on operational effort and IDaaS costs. The account model is a decision with that much reach.
 
 Whichever model you choose, watch one thing. Responses must not let anyone tell whether a user "does not exist" or "does not belong to this tenant." If they can, outsiders can probe who belongs to a tenant. The OWASP Authentication Cheat Sheet also recommends responding to failed logins in a generic way.
 
@@ -104,7 +102,7 @@ The first gap concerns how to split sessions. Separate sessions per tenant keep 
 
 The second gap concerns per-tenant policies. One tenant requires single sign-on, while another asks for a password and multi-factor authentication. You must decide what happens when a user who logged in with a password moves to a tenant that requires single sign-on.
 
-One answer: record how and when the user authenticated at each login. When the user switches tenants, compare that record with the destination tenant's policy, and ask only for the missing authentication. OpenID Connect expresses the authentication level the user met with `acr`, the methods used with `amr`, and the time of authentication with `auth_time`. RFC 9470 defines a flow in which the resource server responds that authentication falls short, and the client asks the authorization server to authenticate the user again. The Loglass talk mentioned above also chose to ask only for missing authentication through step-up authentication (RFC 9470).
+One answer: record how and when the user authenticated at each login. When the user switches tenants, compare that record with the destination tenant's policy, and ask only for the missing authentication. OpenID Connect expresses the authentication level the user met with `acr`, the methods used with `amr`, and the time of authentication with `auth_time`. RFC 9470 (step-up authentication) defines a flow in which the resource server responds that authentication falls short, and the client asks the authorization server to authenticate the user again.
 
 ```mermaid
 flowchart LR
@@ -123,7 +121,7 @@ If I designed this from scratch today, I would start from the following shape.
 - Scope each token to a single tenant, and have the server check membership every time
 - When a user switches tenants, compare the authentication record with the destination's policy and ask only for what is missing
 
-This applies to a design from scratch, though. I would not try to move a running system to this shape in one step. As I said in the talk, we first carve out authentication without changing its behavior (the lift), and decide later whether to redesign it.
+This applies to a design from scratch, though. Moving a running system to this shape in one step is risky. Do not move and redesign at the same time: first carve the system out without changing its behavior, and decide later whether to redesign it.
 
 ## 4. The line between authentication and authorization blurs
 
@@ -154,7 +152,7 @@ The four difficulties above tend to stall on ownership before technology choice.
 
 Each of these often already has an owner. If you draw only technical boundaries when carving out an authentication platform, you leave features without owners, or features that several teams change at once.
 
-We made carving out the features centered on session management our starting line. We left SAML and multi-tenant authentication outside for now. The difficulties in this post generalize and rearrange the "factors to consider together" that I gave as the reason. Decide where to cut and who owns it, together. I consider this the most important point in multi-tenant authentication and authorization.
+So start by carving out the parts whose owner you can settle. For example, every product relies on session management, and one team can own it with relative ease. You can leave features such as single sign-on and cross-tenant login outside for now, since they involve many factors to consider together and their owners are hard to settle right away. Decide where to cut and who owns it, together. I consider this the most important point in multi-tenant authentication and authorization.
 
 # What to decide first
 
@@ -192,8 +190,6 @@ Any question you cannot answer marks a gap in your design and your organization.
 
 # References
 
-- [tech.smarthr.jp - 認証がプロダクトの足かせにならない世界へ —— 認証・認可基盤ユニットの発足と挑戦 (Japanese)](https://tech.smarthr.jp/entry/2026/08/12/102806)
-- [connpass - マルチプロダクト基盤の立ち上げとどう向き合ってきたか (Japanese)](https://loglass-tech.connpass.com/event/408330/)
 - [Speaker Deck - ログラスのマルチプロダクトを支える認証基盤 〜テナントごとに異なる統制とどう向き合うか〜 (Japanese)](https://speakerdeck.com/dada4386/loglass-multi-tenant-auth-step-up)
 - [RFC 9470: OAuth 2.0 Step Up Authentication Challenge Protocol](https://www.rfc-editor.org/rfc/rfc9470)
 - [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html)
