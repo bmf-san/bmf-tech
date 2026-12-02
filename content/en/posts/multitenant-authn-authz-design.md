@@ -160,9 +160,9 @@ Before choosing technology, have your team answer the following questions.
 1. Can one user belong to several tenants? If so, does the user get one account, or one per tenant?
 2. What data does login read across tenants? Which layer guards it?
 3. Do you split sessions per tenant? What do you recheck when a user switches tenants?
-4. Who owns per-tenant policies (single sign-on, multi-factor authentication, session lifetime), and which component checks them?
+4. Which component checks per-tenant policies (single sign-on, multi-factor authentication, session lifetime), and where do you place their inputs?
 5. When policy inputs are unavailable, do you let the login through or stop it?
-6. Which team owns authentication, accounts, authorization, and single sign-on, respectively?
+6. Where do you cut the features around authentication, and who owns each? Where do you keep features whose owners you cannot settle right away?
 
 Any question you cannot answer marks a gap in your design and your organization.
 
