@@ -143,12 +143,11 @@ If you fetch inputs from elsewhere, decide up front which way to fall when the f
 
 ## 5. Ownership gets stuck before technology does
 
-The four difficulties above tend to stall on ownership before technology choice.
+The difficulties above tend to stall on ownership before technology choice. That is because many features around authentication connect to concerns outside authentication.
 
 - In many SaaS products, single sign-on is also a feature you sell, tied to pricing plans and contracts
 - The account model reaches into invitations, user management screens, and how you count users
 - Authorization is the business rules of each product
-- Sessions underpin the login experience and security of every product
 
 Each of these often already has an owner. If you draw only technical boundaries when carving out an authentication platform, you leave features without owners, or features that several teams change at once.
 
