@@ -131,7 +131,7 @@ In multi-tenant SaaS, authorization data seeps into authentication decisions. Co
 - Require multi-factor authentication only for admin roles
 - Enforce single sign-on through tenant settings
 
-Each concerns "how to handle login," so it looks like an authentication decision. Yet the inputs to that decision, such as roles and tenant settings, often live on the authorization side or in each product. When you carve out an authentication platform, where you place these inputs changes the design.
+Each concerns "how to handle login," so it looks like an authentication decision. Yet the inputs to that decision, such as roles and tenant settings, do not necessarily live on the authentication side. When you carve out an authentication platform, where you place these inputs changes the design.
 
 | Placement | What it is | Strengths | Watch out for |
 |---|---|---|---|
