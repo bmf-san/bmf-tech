@@ -20,9 +20,9 @@ draft: false
 
 In multi-tenant SaaS, several companies or organizations (tenants) share one service. One user may also belong to several tenants. Here, multi-tenant authentication means the mechanism that lets such a user switch tenants and log in to each one.
 
-Multi-tenant authentication is hard to handle when you build an authentication platform or carve authentication out of a monolith. It involves many factors to consider together, such as how to use SAML, how to model accounts, and how authorization works.
+Multi-tenant authentication is hard to handle. It involves many factors to consider together, such as how to use SAML, how to model accounts, and how authorization works.
 
-This post organizes those factors. Here is the conclusion first: the difficulty does not lie in any single technology. It lies in how three things tangle inside a single login: authentication, which confirms who the user is; authorization, which decides what the user may do in which tenant; and the policies each tenant sets. So before choosing technology, decide how to model accounts and which layers guard tenant boundaries. Decide who owns each of them at the same time.
+This post organizes those factors. Here is the conclusion first. The difficulty lies in how three things tangle inside a single login: authentication, which confirms who the user is; authorization, which decides what the user may do in which tenant; and the policies each tenant sets. So before choosing technology, decide how to model accounts and which layers guard tenant boundaries. Decide who owns each of them at the same time.
 
 This post targets people who design authentication or authorization for multi-tenant SaaS, and people about to carve out an authentication platform. It does not explain specifications, compare IDaaS products, or describe the design of a specific product. For specification details, see the related posts and references.
 
@@ -169,7 +169,7 @@ Any question you cannot answer marks a gap in your design and your organization.
 
 # Summary
 
-- The difficulty of multi-tenant authentication and authorization does not lie in individual technologies. It lies in how authentication, authorization, and per-tenant policies tangle inside a single login.
+- The difficulty of multi-tenant authentication and authorization lies in how authentication, authorization, and per-tenant policies tangle inside a single login.
 - The root is that one user can belong to several tenants. The account model affects the design that follows.
 - Stack layers to guard tenant boundaries. Around login, though, the database layer collides with cross-tenant reads, so decide how to compensate up front.
 - When users cross tenants, record how and when they authenticated, and ask only for what the destination policy still requires.
