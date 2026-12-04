@@ -67,7 +67,7 @@ I bought it to try light game. This affordable, beginner-friendly rod is easy to
 | Retrieve per crank | 81 cm |
 | Line capacity (fluorocarbon) | 2 lb-170 m, 3 lb-95 m, 4 lb-75 m |
 
-My second light game reel, and now the one I use most. With the high gear (HG), it retrieves more line per crank than the Sedona (gear ratio 5.0) and weighs 35 g less.
+My second light game reel, and now the one I use most. With the high gear (HG), it retrieves 15 cm more line per crank than the Sedona (gear ratio 5.0, 66 cm per crank) and weighs 35 g less.
 
 ## Reel: Shimano 23 Sedona C2000S (Backup)
 [Shimano 23 Sedona C2000S](https://link.amazon/B0c0p3vBk)
@@ -76,6 +76,9 @@ My second light game reel, and now the one I use most. With the high gear (HG), 
 | --- | --- |
 | Gear ratio | 5.0 |
 | Weight | 215 g |
+| Max drag | 3 kg |
+| Retrieve per crank | 66 cm |
+| Line capacity (PE) | size 0.6-150 m, size 0.8-110 m, size 1-80 m |
 
 My first reel, bought for light game. Now that the Soare BB is my main reel, I keep this one spooled with PE line as a backup.
 
