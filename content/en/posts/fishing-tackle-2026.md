@@ -36,10 +36,10 @@ Two principles run through my setup:
 # Tackle at a Glance
 | Fishing | Rod | Reel | Line |
 | --- | --- | --- | --- |
-| Light game | 23 Soare BB S76UL-S | 23 Sedona C2000S | Dangan Braid Light Game X4, size 0.3 |
+| Light game | 23 Soare BB S76UL-S | 26 Soare BB C2000SSHG | Gekkabijin TYPE-F Yo, 2.5 lb |
 | Hard rockfish | 25 Salty Advance Shore Model Rockfish S83MH | 16 Aernos C3000 | Super X-wire 4, size 1.2 |
 
-Neither setup uses a leader; I tie the PE line straight to the lure. I also own a telescopic rod, the 23 Freegame S76UL.
+Neither setup uses a leader: I tie fluorocarbon line straight to the lure for light game and PE line for hard rockfish. For light game I also keep a 23 Sedona C2000S spooled with PE line as a backup reel. I also own a telescopic rod, the 23 Freegame S76UL.
 
 # Light Game Tackle
 ## Rod: Shimano 23 Soare BB S76UL-S
@@ -56,7 +56,12 @@ Neither setup uses a leader; I tie the PE line straight to the lure. I also own 
 
 I bought it to try light game. This affordable, beginner-friendly rod is easy to use. On my first trip with it, I caught scorpionfish (kasago) one after another, and that hooked me on fishing for good.
 
-## Reel: Shimano 23 Sedona C2000S
+## Reel: Shimano 26 Soare BB C2000SSHG
+[Shimano 26 Soare BB C2000SSHG](https://link.amazon/B0d4DFLDW)
+
+My second light game reel, and now the one I use most. A C2000 size with a shallow spool (SS) and a high gear ratio (HG).
+
+## Reel: Shimano 23 Sedona C2000S (Backup)
 [Shimano 23 Sedona C2000S](https://link.amazon/B0c0p3vBk)
 
 | Item | Value |
@@ -64,7 +69,14 @@ I bought it to try light game. This affordable, beginner-friendly rod is easy to
 | Gear ratio | 5.0 |
 | Weight | 215 g |
 
-I bought it for light game.
+My first reel, bought for light game. Now that the Soare BB is my main reel, I keep this one spooled with PE line as a backup.
+
+## Line: Daiwa Gekkabijin TYPE-F Yo, Sight Orange, 2.5 lb
+[Daiwa Gekkabijin TYPE-F Yo, Sight Orange, 2.5 lb](https://link.amazon/B026okZKP)
+
+A fluorocarbon line for horse mackerel and rockfish, spooled on the Soare BB. It fits within the rod's rated line (fluorocarbon 1 to 4 lb). The sight orange color makes the line easy to follow.
+
+Before Gekkabijin I used [Seaguar Fluoro Meister 300 m, Clear](https://link.amazon/B05EZowJ4) in 3 lb. I no longer use it, but I still have it.
 
 ## Line: Major Craft Dangan Braid Light Game X4
 [Major Craft Dangan Braid Light Game X4 (150 m)](https://link.amazon/B0iq8Ocij)
@@ -84,12 +96,13 @@ I use three weight and hook combinations. To catch more fish, I stick to small h
 ### Ecogear Aji Shokunin Aji Must 2"
 [Ecogear Aji Shokunin Aji Must](https://link.amazon/B0b8KNRzF)
 
-It measures 49 mm, and the maker calls it "the basic." I use four colors:
+It measures 49 mm, and the maker calls it "the basic." I use five colors:
 
 - [#010 Pearl Glow](https://link.amazon/B02TWp7pD)
 - [#407 Ami Ebi (krill)](https://link.amazon/B0118iZEq)
 - [#318 UV Clear](https://link.amazon/B00MtrQHT)
 - [#386 UV Chart Blue Flake](https://link.amazon/B01FOPYE9)
+- [#019 Pink Glow](https://link.amazon/B03hAZsEx)
 
 ### Tsuri goo Ajing Worm Set
 [Tsuri goo ajing worm set (4 cm, 5 colors, 40 pieces, with case)](https://link.amazon/B0ceKx3xj)
