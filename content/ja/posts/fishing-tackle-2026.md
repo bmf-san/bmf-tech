@@ -59,7 +59,15 @@ draft: false
 ## リール：シマノ 26ソアレBB C2000SSHG
 [シマノ 26ソアレBB C2000SSHG](https://link.amazon/B0d4DFLDW)
 
-ライトゲーム用の2台目のリールで、今はこれをメインで使っている。C2000サイズの浅溝スプール（SS）で、ギアはハイギア（HG）である。
+| 項目 | 値 |
+| --- | --- |
+| ギア比 | 6.0 |
+| 自重 | 180g |
+| 最大ドラグ力 | 3kg |
+| 最大巻上長 | 81cm（ハンドル1回転） |
+| 糸巻量（フロロ） | 2lb-170m、3lb-95m、4lb-75m |
+
+ライトゲーム用の2台目のリールで、今はこれをメインで使っている。ハイギア（HG）なので、セドナ（ギア比5.0）より1回転で多く巻き取れ、35g軽い。
 
 ## リール：シマノ 23セドナ C2000S（サブ）
 [シマノ 23セドナ C2000S](https://link.amazon/B0c0p3vBk)
@@ -195,6 +203,7 @@ draft: false
 - [fish.shimano.com - ソアレBB](https://fish.shimano.com/ja-JP/product/rod/lightsalt/a075f00003xgh7lqaq.html)
 - [fish.shimano.com - ソルティーアドバンス ショアモデル](https://fish.shimano.com/ja-JP/product/rod/shoresalt/other/a075f00004axuetqap_2.html)
 - [fish.shimano.com - フリーゲーム](https://fish.shimano.com/ja-JP/product/rod/freestyle/freegames/a075f000043nezzqa0.html)
+- [fish.shimano.com - ソアレBB（リール）](https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html)
 - [fish.shimano.com - セドナ](https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003s9eq8qai.html)
 - [duel.co.jp - スーパーエックスワイヤー4](https://www.duel.co.jp/products/detail.php?pid=220)
 - [majorcraft.co.jp - 弾丸ブレイド ライトゲーム専用X4](https://www.majorcraft.co.jp/other_items/dbl4/)
