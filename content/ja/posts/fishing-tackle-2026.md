@@ -91,14 +91,15 @@ draft: false
 
 4本編みのライトゲーム用PEラインで、セドナに0.3号（6lb）を巻いている。ロッドの適合ライン（PE0.1〜0.4号）の範囲に収まる。
 
-## ジグヘッド：ダイワ 月下美人ジグヘッドSS
-重さとフックサイズの違う3種類を使っている。数釣りを優先して、フックは小さめの#10と#8にしている。
+## ジグヘッド：ダイワ 月下美人ジグヘッドSS／アジングジグヘッドX
+重さの違う4種類を使っている。数釣りを優先して、フックはすべて小さめの#10にしている。
 
-| 重さ | フックサイズ | リンク |
-| --- | --- | --- |
-| 1.0g | #10 | [月下美人ジグヘッドSS 1.0g #10](https://link.amazon/B0c1OgU6R) |
-| 2.0g | #10 | [月下美人ジグヘッドSS 2.0g #10](https://link.amazon/B0eHdJAyJ) |
-| 3.0g | #8 | [月下美人ジグヘッドSS 3.0g #8](https://link.amazon/B0gmZaonN) |
+| 製品 | 重さ | フックサイズ | リンク |
+| --- | --- | --- | --- |
+| アジングジグヘッドX | 0.5g | #10 | [daiwa.com - 月下美人アジングジグヘッドX](https://www.daiwa.com/jp/product/n0tj6ix) |
+| ジグヘッドSS | 1.0g | #10 | [月下美人ジグヘッドSS 1.0g #10](https://link.amazon/B0c1OgU6R) |
+| ジグヘッドSS | 2.0g | #10 | [月下美人ジグヘッドSS 2.0g #10](https://link.amazon/B0eHdJAyJ) |
+| アジングジグヘッドX | 3.0g | #10 | [月下美人アジングジグヘッドX 3.0g #10](https://link.amazon/B0g5kkM00) |
 
 ## ワーム
 ### エコギア アジ職人 アジマスト 2インチ
@@ -208,6 +209,7 @@ draft: false
 - [duel.co.jp - スーパーエックスワイヤー4](https://www.duel.co.jp/products/detail.php?pid=220)
 - [majorcraft.co.jp - 弾丸ブレイド ライトゲーム専用X4](https://www.majorcraft.co.jp/other_items/dbl4/)
 - [daiwa.com - 月下美人ジグヘッドSS](https://www.daiwa.com/jp/product/jxjwn2o)
+- [daiwa.com - 月下美人アジングジグヘッドX](https://www.daiwa.com/jp/product/n0tj6ix)
 - [ecogear.jp - アジ職人 アジマスト](https://ecogear.jp/ecogear/aji_shokunin_aji_must/)
 - [ecogear.jp - ロックマックス](https://ecogear.jp/ecogear/rock_max/)
 - [ecogear.jp - グラスミノー](https://ecogear.jp/ecogear/grass_minnow/)
