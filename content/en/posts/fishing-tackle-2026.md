@@ -91,14 +91,15 @@ Before Gekkabijin I used [Seaguar Fluoro Meister 300 m, Clear](https://link.amaz
 
 A 4-strand PE line made for light game. I spool size 0.3 (6 lb) on the Sedona, which fits within the rod's rated line (PE 0.1 to 0.4).
 
-## Jig Heads: Daiwa Gekkabijin Jighead SS
-I use three weight and hook combinations. To catch more fish, I stick to small hooks, #10 and #8.
+## Jig Heads: Daiwa Gekkabijin Jighead SS / Ajing Jighead X
+I use four weights. To catch more fish, I use a small #10 hook on every one.
 
-| Weight | Hook size | Link |
-| --- | --- | --- |
-| 1.0 g | #10 | [Gekkabijin Jighead SS 1.0 g #10](https://link.amazon/B0c1OgU6R) |
-| 2.0 g | #10 | [Gekkabijin Jighead SS 2.0 g #10](https://link.amazon/B0eHdJAyJ) |
-| 3.0 g | #8 | [Gekkabijin Jighead SS 3.0 g #8](https://link.amazon/B0gmZaonN) |
+| Product | Weight | Hook size | Link |
+| --- | --- | --- | --- |
+| Ajing Jighead X | 0.5 g | #10 | [daiwa.com - Gekkabijin Ajing Jighead X (Japanese)](https://www.daiwa.com/jp/product/n0tj6ix) |
+| Jighead SS | 1.0 g | #10 | [Gekkabijin Jighead SS 1.0 g #10](https://link.amazon/B0c1OgU6R) |
+| Jighead SS | 2.0 g | #10 | [Gekkabijin Jighead SS 2.0 g #10](https://link.amazon/B0eHdJAyJ) |
+| Ajing Jighead X | 3.0 g | #10 | [Gekkabijin Ajing Jighead X 3.0 g #10](https://link.amazon/B0g5kkM00) |
 
 ## Worms
 ### Ecogear Aji Shokunin Aji Must 2"
@@ -208,6 +209,7 @@ A telescopic all-round rod that packs down short. I take it along for a quick bi
 - [duel.co.jp - Super X-wire 4 (Japanese)](https://www.duel.co.jp/products/detail.php?pid=220)
 - [majorcraft.co.jp - Dangan Braid Light Game X4 (Japanese)](https://www.majorcraft.co.jp/other_items/dbl4/)
 - [daiwa.com - Gekkabijin Jighead SS (Japanese)](https://www.daiwa.com/jp/product/jxjwn2o)
+- [daiwa.com - Gekkabijin Ajing Jighead X (Japanese)](https://www.daiwa.com/jp/product/n0tj6ix)
 - [ecogear.jp - Aji Shokunin Aji Must (Japanese)](https://ecogear.jp/ecogear/aji_shokunin_aji_must/)
 - [ecogear.jp - Rock Max (Japanese)](https://ecogear.jp/ecogear/rock_max/)
 - [ecogear.jp - Grass Minnow (Japanese)](https://ecogear.jp/ecogear/grass_minnow/)
