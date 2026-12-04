@@ -59,7 +59,15 @@ I bought it to try light game. This affordable, beginner-friendly rod is easy to
 ## Reel: Shimano 26 Soare BB C2000SSHG
 [Shimano 26 Soare BB C2000SSHG](https://link.amazon/B0d4DFLDW)
 
-My second light game reel, and now the one I use most. A C2000 size with a shallow spool (SS) and a high gear ratio (HG).
+| Item | Value |
+| --- | --- |
+| Gear ratio | 6.0 |
+| Weight | 180 g |
+| Max drag | 3 kg |
+| Retrieve per crank | 81 cm |
+| Line capacity (fluorocarbon) | 2 lb-170 m, 3 lb-95 m, 4 lb-75 m |
+
+My second light game reel, and now the one I use most. With the high gear (HG), it retrieves more line per crank than the Sedona (gear ratio 5.0) and weighs 35 g less.
 
 ## Reel: Shimano 23 Sedona C2000S (Backup)
 [Shimano 23 Sedona C2000S](https://link.amazon/B0c0p3vBk)
@@ -195,6 +203,7 @@ A telescopic all-round rod that packs down short. I take it along for a quick bi
 - [fish.shimano.com - Soare BB (Japanese)](https://fish.shimano.com/ja-JP/product/rod/lightsalt/a075f00003xgh7lqaq.html)
 - [fish.shimano.com - Salty Advance Shore Model (Japanese)](https://fish.shimano.com/ja-JP/product/rod/shoresalt/other/a075f00004axuetqap_2.html)
 - [fish.shimano.com - Freegame (Japanese)](https://fish.shimano.com/ja-JP/product/rod/freestyle/freegames/a075f000043nezzqa0.html)
+- [fish.shimano.com - Soare BB reel (Japanese)](https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00004dgnmqqap.html)
 - [fish.shimano.com - Sedona (Japanese)](https://fish.shimano.com/ja-JP/product/reel/hanyouspinning/a075f00003s9eq8qai.html)
 - [duel.co.jp - Super X-wire 4 (Japanese)](https://www.duel.co.jp/products/detail.php?pid=220)
 - [majorcraft.co.jp - Dangan Braid Light Game X4 (Japanese)](https://www.majorcraft.co.jp/other_items/dbl4/)
